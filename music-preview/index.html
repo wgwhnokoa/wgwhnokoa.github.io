@@ -18,7 +18,7 @@
   const first = new URL(requested, location.origin);
   const start = first.origin === location.origin && !first.pathname.startsWith('/music-preview/')
     ? first.href : location.origin + '/';
-  const titles = new Map([["/2026/03/02/Senren%20Banka/","《千恋*万花》：Galgame界的原神？我的入坑作杂谈 · Sana's Blog"],["/2026/02/01/First-Introduction/","算是自我介绍？ · Sana's Blog"],["/2026/07/01/Standard/","关于本站的评分细则与交流指南 · Sana's Blog"],["/2026/06/14/Atri/","《Atri-My Dear Moments》：标准的新人入坑作 · Sana's Blog"]]);
+  const titles = new Map([["/2026/03/02/Senren%20Banka/","《千恋*万花》：Galgame界的原神？我的入坑作杂谈 · Sana's Blog"],["/2026/02/01/First-Introduction/","算是自我介绍？ · Sana's Blog"],["/2026/07/01/Standard/","关于本站的评分细则与交流指南 · Sana's Blog"],["/2026/06/14/Atri/","《Atri-My Dear Moments》：标准的新人入坑作 · Sana's Blog"],["/2026/12/09/Jun-Maeda/","写给麻枝准：那些陪我走过的日子 · Sana's Blog"]]);
   const siteTitle = document.title;
   function showTitle(pathname) {
     const path = pathname.replace(/index[.]html$/, '');
